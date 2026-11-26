@@ -1,0 +1,763 @@
+[
+  {
+    "page_index": 0,
+    "width": 648,
+    "height": 785,
+    "blocks": [
+      {
+        "label": "header_image",
+        "reading_order": 7,
+        "block_order": null,
+        "group_id": 0,
+        "title_level": null,
+        "score": 0.48370403,
+        "bbox": [
+          37,
+          35,
+          78,
+          74
+        ],
+        "block_polygon_points": [
+          37,
+          35,
+          78,
+          35,
+          78,
+          74,
+          37,
+          74
+        ],
+        "content": "",
+        "image": "img_in_header_image_box_37_35_78_74.jpg"
+      },
+      {
+        "label": "paragraph_title",
+        "reading_order": 12,
+        "block_order": 1,
+        "group_id": 1,
+        "title_level": null,
+        "score": 0.5080031,
+        "bbox": [
+          105,
+          18,
+          237,
+          38
+        ],
+        "block_polygon_points": [
+          105,
+          18,
+          236,
+          18,
+          236,
+          37,
+          105,
+          37
+        ],
+        "content": "Balaji Dry Fruits",
+        "image": null
+      },
+      {
+        "label": "paragraph_title",
+        "reading_order": 27,
+        "block_order": 2,
+        "group_id": 2,
+        "title_level": null,
+        "score": 0.3943664,
+        "bbox": [
+          330,
+          18,
+          438,
+          37
+        ],
+        "block_polygon_points": [
+          330,
+          18,
+          437,
+          18,
+          437,
+          36,
+          330,
+          36
+        ],
+        "content": "TAX INVOICE",
+        "image": null
+      },
+      {
+        "label": "header",
+        "reading_order": 31,
+        "block_order": null,
+        "group_id": 3,
+        "title_level": null,
+        "score": 0.55336034,
+        "bbox": [
+          482,
+          18,
+          635,
+          34
+        ],
+        "block_polygon_points": [
+          482,
+          18,
+          634,
+          18,
+          634,
+          33,
+          482,
+          33
+        ],
+        "content": "ORIGINAL FOR RECIPIENT",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 40,
+        "block_order": 3,
+        "group_id": 4,
+        "title_level": null,
+        "score": 0.33144698,
+        "bbox": [
+          103,
+          43,
+          318,
+          141
+        ],
+        "block_polygon_points": [
+          103,
+          43,
+          318,
+          43,
+          318,
+          141,
+          103,
+          141
+        ],
+        "content": "301, Janta Fruits Market, Jaipur, Rajasthan,\n302001\nPHONE: 9981278197\nGSTIN: 1234ABCD12X1\nPAN NUMBER: ABCD12X1\nEMAIL: balajifruits@gmail.com\nInvoice No: S10\nInvoice Date: 29 Mar 2026\nDue Date: 13 Apr 2026",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 61,
+        "block_order": 4,
+        "group_id": 4,
+        "title_level": null,
+        "score": 0.63684875,
+        "bbox": [
+          329,
+          43,
+          470,
+          94
+        ],
+        "block_polygon_points": [
+          329,
+          43,
+          470,
+          43,
+          470,
+          94,
+          329,
+          94
+        ],
+        "content": "",
+        "image": null
+      },
+      {
+        "label": "paragraph_title",
+        "reading_order": 75,
+        "block_order": 5,
+        "group_id": 6,
+        "title_level": null,
+        "score": 0.47735038,
+        "bbox": [
+          11,
+          160,
+          57,
+          175
+        ],
+        "block_polygon_points": [
+          11,
+          160,
+          56,
+          160,
+          56,
+          174,
+          11,
+          174
+        ],
+        "content": "BILL TO",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 79,
+        "block_order": 6,
+        "group_id": 7,
+        "title_level": null,
+        "score": 0.67851037,
+        "bbox": [
+          13,
+          189,
+          93,
+          205
+        ],
+        "block_polygon_points": [
+          13,
+          189,
+          92,
+          189,
+          92,
+          204,
+          13,
+          204
+        ],
+        "content": "Shyam Fruits",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 86,
+        "block_order": 7,
+        "group_id": 8,
+        "title_level": null,
+        "score": 0.49855003,
+        "bbox": [
+          325,
+          160,
+          376,
+          175
+        ],
+        "block_polygon_points": [
+          325,
+          160,
+          375,
+          160,
+          375,
+          174,
+          325,
+          174
+        ],
+        "content": "SHIP TO",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 89,
+        "block_order": 8,
+        "group_id": 9,
+        "title_level": null,
+        "score": 0.51174957,
+        "bbox": [
+          13,
+          212,
+          233,
+          244
+        ],
+        "block_polygon_points": [
+          13,
+          212,
+          233,
+          212,
+          233,
+          244,
+          13,
+          244
+        ],
+        "content": "105, Janta Fruits Market, City Market, Jaipur\nPin: 302001",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 107,
+        "block_order": 9,
+        "group_id": 10,
+        "title_level": null,
+        "score": 0.48673674,
+        "bbox": [
+          14,
+          247,
+          150,
+          261
+        ],
+        "block_polygon_points": [
+          14,
+          247,
+          149,
+          247,
+          149,
+          260,
+          14,
+          260
+        ],
+        "content": "PAN Number: 12345XA12",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 110,
+        "block_order": 10,
+        "group_id": 11,
+        "title_level": null,
+        "score": 0.6427607,
+        "bbox": [
+          329,
+          189,
+          408,
+          205
+        ],
+        "block_polygon_points": [
+          329,
+          189,
+          407,
+          189,
+          407,
+          204,
+          329,
+          204
+        ],
+        "content": "Shyam Fruits",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 113,
+        "block_order": 11,
+        "group_id": 12,
+        "title_level": null,
+        "score": 0.48421487,
+        "bbox": [
+          14,
+          264,
+          142,
+          278
+        ],
+        "block_polygon_points": [
+          14,
+          264,
+          141,
+          264,
+          141,
+          277,
+          14,
+          277
+        ],
+        "content": "GSTIN: XYZ12345XA12",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 118,
+        "block_order": 12,
+        "group_id": 13,
+        "title_level": null,
+        "score": 0.822846,
+        "bbox": [
+          328,
+          211,
+          602,
+          244
+        ],
+        "block_polygon_points": [
+          328,
+          211,
+          602,
+          211,
+          602,
+          244,
+          328,
+          244
+        ],
+        "content": "101, Janta Fruits Market, City Market, Jaipur, Rajasthan\nPin: 302002",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 120,
+        "block_order": 13,
+        "group_id": 14,
+        "title_level": null,
+        "score": 0.5663137,
+        "bbox": [
+          13,
+          281,
+          153,
+          297
+        ],
+        "block_polygon_points": [
+          13,
+          281,
+          152,
+          281,
+          152,
+          296,
+          13,
+          296
+        ],
+        "content": "Place of Supply: Rajasthan",
+        "image": null
+      },
+      {
+        "label": "table",
+        "reading_order": 132,
+        "block_order": null,
+        "group_id": 15,
+        "title_level": null,
+        "score": 0.91648334,
+        "bbox": [
+          11,
+          314,
+          641,
+          462
+        ],
+        "block_polygon_points": [
+          11,
+          314,
+          641,
+          314,
+          641,
+          462,
+          11,
+          462
+        ],
+        "content": "\u003Ctable\u003E\u003Ctr\u003E\u003Ctd\u003EItems\u003C/td\u003E\u003Ctd\u003EHSN\u003C/td\u003E\u003Ctd\u003EQuantity\u003C/td\u003E\u003Ctd\u003ERate\u003C/td\u003E\u003Ctd\u003ETax / Unit\u003C/td\u003E\u003Ctd\u003EAmount\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E\u003Cimg src=\u0022imgs/img_in_image_box_18_347_51_380.jpg\u0022 alt=\u0022Image\u0022\u0022 /\u003E\u003C/td\u003E\u003Ctd\u003EAlmond 8135010\u003C/td\u003E\u003Ctd\u003E1.0 KG\u003C/td\u003E\u003Ctd\u003E904.76\u003C/td\u003E\u003Ctd\u003E45.24 (5%)\u003C/td\u003E\u003Ctd\u003E950.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E\u003Cimg src=\u0022imgs/img_in_image_box_17_386_52_418.jpg\u0022 alt=\u0022Image\u0022\u0022 /\u003E\u003C/td\u003E\u003Ctd\u003ECashew 8135010\u003C/td\u003E\u003Ctd\u003E1.0 Piece\u003C/td\u003E\u003Ctd\u003E857.14\u003C/td\u003E\u003Ctd\u003E42.86 (5%)\u003C/td\u003E\u003Ctd\u003E900.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E\u003Cimg src=\u0022imgs/img_in_image_box_16_425_53_462.jpg\u0022 alt=\u0022Image\u0022\u0022 /\u003E\u003C/td\u003E\u003Ctd\u003ERaisin 8135010\u003C/td\u003E\u003Ctd\u003E1.0 KG\u003C/td\u003E\u003Ctd\u003E428.57\u003C/td\u003E\u003Ctd\u003E21.43 (5%)\u003C/td\u003E\u003Ctd\u003E450.00\u003C/td\u003E\u003C/tr\u003E\u003C/table\u003E",
+        "image": null
+      },
+      {
+        "label": "paragraph_title",
+        "reading_order": 162,
+        "block_order": 14,
+        "group_id": 19,
+        "title_level": null,
+        "score": 0.37244058,
+        "bbox": [
+          16,
+          485,
+          66,
+          500
+        ],
+        "block_polygon_points": [
+          16,
+          485,
+          65,
+          485,
+          65,
+          499,
+          16,
+          499
+        ],
+        "content": "Sub Total",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 165,
+        "block_order": 15,
+        "group_id": 20,
+        "title_level": null,
+        "score": 0.68068767,
+        "bbox": [
+          14,
+          517,
+          85,
+          532
+        ],
+        "block_polygon_points": [
+          14,
+          517,
+          84,
+          517,
+          84,
+          531,
+          14,
+          531
+        ],
+        "content": "Bank Details",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 169,
+        "block_order": 16,
+        "group_id": 21,
+        "title_level": null,
+        "score": 0.69240206,
+        "bbox": [
+          13,
+          538,
+          221,
+          553
+        ],
+        "block_polygon_points": [
+          13,
+          538,
+          220,
+          538,
+          220,
+          552,
+          13,
+          552
+        ],
+        "content": "Account holder: Balaji Fruits Wholesalers",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 172,
+        "block_order": 17,
+        "group_id": 22,
+        "title_level": null,
+        "score": 0.7109345,
+        "bbox": [
+          13,
+          556,
+          163,
+          570
+        ],
+        "block_polygon_points": [
+          13,
+          556,
+          162,
+          556,
+          162,
+          569,
+          13,
+          569
+        ],
+        "content": "Account holder: 1234567890",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 175,
+        "block_order": 18,
+        "group_id": 23,
+        "title_level": null,
+        "score": 0.7402115,
+        "bbox": [
+          14,
+          573,
+          149,
+          587
+        ],
+        "block_polygon_points": [
+          14,
+          573,
+          148,
+          573,
+          148,
+          586,
+          14,
+          586
+        ],
+        "content": "Bank: State Bank Of India",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 183,
+        "block_order": 19,
+        "group_id": 24,
+        "title_level": null,
+        "score": 0.64281774,
+        "bbox": [
+          14,
+          591,
+          94,
+          605
+        ],
+        "block_polygon_points": [
+          14,
+          591,
+          93,
+          591,
+          93,
+          604,
+          14,
+          604
+        ],
+        "content": "Branch: Jaipur",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 187,
+        "block_order": 20,
+        "group_id": 25,
+        "title_level": null,
+        "score": 0.6322645,
+        "bbox": [
+          14,
+          608,
+          143,
+          622
+        ],
+        "block_polygon_points": [
+          14,
+          608,
+          142,
+          608,
+          142,
+          621,
+          14,
+          621
+        ],
+        "content": "IFSC code: SBIN000123",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 196,
+        "block_order": 21,
+        "group_id": 26,
+        "title_level": null,
+        "score": 0.61495084,
+        "bbox": [
+          13,
+          624,
+          176,
+          640
+        ],
+        "block_polygon_points": [
+          13,
+          624,
+          175,
+          624,
+          175,
+          639,
+          13,
+          639
+        ],
+        "content": "UPI ID: 9981278197@hdfcbank",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 200,
+        "block_order": 22,
+        "group_id": 27,
+        "title_level": null,
+        "score": 0.5094091,
+        "bbox": [
+          266,
+          540,
+          335,
+          571
+        ],
+        "block_polygon_points": [
+          266,
+          540,
+          335,
+          540,
+          335,
+          571,
+          266,
+          571
+        ],
+        "content": "UPI QR Scan To Pay",
+        "image": null
+      },
+      {
+        "label": "image",
+        "reading_order": 209,
+        "block_order": null,
+        "group_id": 25,
+        "title_level": null,
+        "score": 0.9280603,
+        "bbox": [
+          259,
+          571,
+          337,
+          648
+        ],
+        "block_polygon_points": [
+          259,
+          571,
+          337,
+          571,
+          337,
+          648,
+          259,
+          648
+        ],
+        "content": "",
+        "image": "img_in_image_box_259_571_337_648.jpg"
+      },
+      {
+        "label": "table",
+        "reading_order": 220,
+        "block_order": null,
+        "group_id": 26,
+        "title_level": null,
+        "score": 0.8430942,
+        "bbox": [
+          368,
+          516,
+          629,
+          666
+        ],
+        "block_polygon_points": [
+          368,
+          516,
+          629,
+          516,
+          629,
+          666,
+          368,
+          666
+        ],
+        "content": "\u003Ctable\u003E\u003Ctr\u003E\u003Ctd\u003ETaxable Amount\u003C/td\u003E\u003Ctd\u003E\u20B9 2190.47\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003ECGST @ 2.50%\u003C/td\u003E\u003Ctd\u003E\u20B9 54.77\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003ESGST @ 2.50%\u003C/td\u003E\u003Ctd\u003E\u20B9 54.77\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003ETotal Amount\u003C/td\u003E\u003Ctd\u003E\u20B9 2300.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EReceived Amount\u003C/td\u003E\u003Ctd\u003E\u20B9 0.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EBalance\u003C/td\u003E\u003Ctd\u003E\u20B9 2300.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EPrevious Balance\u003C/td\u003E\u003Ctd\u003E\u20B9 2239.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003ECurrent Balance\u003C/td\u003E\u003Ctd\u003E\u20B9 4539.00\u003C/td\u003E\u003C/tr\u003E\u003C/table\u003E",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 284,
+        "block_order": 23,
+        "group_id": 30,
+        "title_level": null,
+        "score": 0.8071627,
+        "bbox": [
+          429,
+          682,
+          629,
+          714
+        ],
+        "block_polygon_points": [
+          429,
+          682,
+          629,
+          682,
+          629,
+          714,
+          429,
+          714
+        ],
+        "content": "Total Amount in Words INR Two Thousand Three Hundred Only",
+        "image": null
+      },
+      {
+        "label": "image",
+        "reading_order": 293,
+        "block_order": null,
+        "group_id": 28,
+        "title_level": null,
+        "score": 0.7292115,
+        "bbox": [
+          536,
+          736,
+          635,
+          784
+        ],
+        "block_polygon_points": [
+          536,
+          736,
+          635,
+          736,
+          635,
+          784,
+          536,
+          784
+        ],
+        "content": "",
+        "image": "img_in_image_box_536_736_635_784.jpg"
+      }
+    ]
+  }
+]

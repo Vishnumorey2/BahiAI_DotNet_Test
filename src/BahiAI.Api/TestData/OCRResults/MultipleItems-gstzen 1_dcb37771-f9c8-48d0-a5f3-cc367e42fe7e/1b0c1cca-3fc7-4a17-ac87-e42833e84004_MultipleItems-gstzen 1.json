@@ -1,0 +1,165 @@
+[
+  {
+    "page_index": 0,
+    "width": 3474,
+    "height": 4084,
+    "blocks": [
+      {
+        "label": "header_image",
+        "reading_order": 4,
+        "block_order": null,
+        "group_id": 0,
+        "title_level": null,
+        "score": 0.8710614,
+        "bbox": [
+          241,
+          297,
+          1273,
+          537
+        ],
+        "block_polygon_points": [
+          241,
+          297,
+          1273,
+          297,
+          1273,
+          537,
+          241,
+          537
+        ],
+        "content": "",
+        "image": "img_in_header_image_box_241_297_1273_537.jpg"
+      },
+      {
+        "label": "paragraph_title",
+        "reading_order": 65,
+        "block_order": 1,
+        "group_id": 1,
+        "title_level": null,
+        "score": 0.45888978,
+        "bbox": [
+          1484,
+          485,
+          1984,
+          573
+        ],
+        "block_polygon_points": [
+          1484,
+          485,
+          1984,
+          485,
+          1984,
+          573,
+          1484,
+          573
+        ],
+        "content": "Tax Invoice",
+        "image": null
+      },
+      {
+        "label": "header",
+        "reading_order": 66,
+        "block_order": null,
+        "group_id": 2,
+        "title_level": null,
+        "score": 0.7918294,
+        "bbox": [
+          2560,
+          509,
+          3237,
+          580
+        ],
+        "block_polygon_points": [
+          2560,
+          509,
+          3237,
+          509,
+          3237,
+          580,
+          2560,
+          580
+        ],
+        "content": "Original for Recipient",
+        "image": null
+      },
+      {
+        "label": "table",
+        "reading_order": 106,
+        "block_order": null,
+        "group_id": 3,
+        "title_level": null,
+        "score": 0.8387805,
+        "bbox": [
+          245,
+          658,
+          3212,
+          1402
+        ],
+        "block_polygon_points": [
+          245,
+          658,
+          3212,
+          658,
+          3212,
+          1402,
+          245,
+          1402
+        ],
+        "content": "\u003Ctable\u003E\u003Ctr\u003E\u003Ctd\u003ESupplier: CloudZen Software Labs Pvt. Ltd. State: Jharkhand State Code: JH-20 GSTIN: 20QXOCC9424D1Z5\u003C/td\u003E\u003Ctd\u003EDetails of Invoice: Invoice Number: 17-18/JH/97 Invoice Date: July 26, 2017 Invoice Amount: INR 47,925.00 Reverse charge applicable: No\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EDetails of Buyer (Bill To): Cipla Ltd State: Rajasthan - 757166 State Code: RJ-08 GSTIN: 08AKOCX6349P1ZL\u003C/td\u003E\u003Ctd\u003EDetails of Consignee (Shipped To): Cipla Ltd State: Rajasthan - 757166 State Code: RJ-08 GSTIN: 08AKOCX6349P1ZL\u003C/td\u003E\u003C/tr\u003E\u003C/table\u003E",
+        "image": null
+      },
+      {
+        "label": "table",
+        "reading_order": 200,
+        "block_order": null,
+        "group_id": 4,
+        "title_level": null,
+        "score": 0.96176416,
+        "bbox": [
+          234,
+          1487,
+          3223,
+          2895
+        ],
+        "block_polygon_points": [
+          234,
+          1487,
+          3223,
+          1487,
+          3223,
+          2895,
+          234,
+          2895
+        ],
+        "content": "\u003Ctable\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003E#\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EDescription\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003ETaxable Value\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003EIGST\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003ETotal\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EHSN/ SAC\u003C/td\u003E\u003Ctd\u003EQty\u003C/td\u003E\u003Ctd\u003EUnit Rate\u003C/td\u003E\u003Ctd\u003ERate\u003C/td\u003E\u003Ctd\u003EAmount\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003E1\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EOTHER BLCHD WOVN FBRCS WGHNG \u0026gt;200 G/M2\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E12,096.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E18.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E2,177.28\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E14,273.28\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E521222\u003C/td\u003E\u003Ctd\u003E9.00 GMS\u003C/td\u003E\u003Ctd\u003E1,344.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003E2\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EOTER BEANS DRIED \u0026amp; SHLD\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E7,742.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E18.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E1,393.56\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E9,135.56\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E071339\u003C/td\u003E\u003Ctd\u003E7.00 UNT\u003C/td\u003E\u003Ctd\u003E1,106.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003E3\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EGLAZIERS \u0026amp; GRAFTING PUTY, RESIN ELEMENTS NON RFRCTRY SRFCNG PRPN FR FLOORS, WALL ETC\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E9,345.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E28.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E2,616.60\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E11,961.60\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E321490\u003C/td\u003E\u003Ctd\u003E7.00 CCM\u003C/td\u003E\u003Ctd\u003E1,335.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003E4\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EOTHER, FRESH OR CHILLED\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E7,567.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E28.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E2,118.76\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E9,685.76\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E020735\u003C/td\u003E\u003Ctd\u003E7.00 BTL\u003C/td\u003E\u003Ctd\u003E1,081.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003E5\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EOTHER COSMETIC \u0026amp; TOILT PRPN N E S\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E2,241.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E28.00\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E627.48\u003C/td\u003E\u003Ctd rowspan=\u00222\u0022\u003E2,868.48\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E33079090\u003C/td\u003E\u003Ctd\u003E3.00 MLT\u003C/td\u003E\u003Ctd\u003E747.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003ETotal Amounts (INR)\u003C/td\u003E\u003Ctd\u003E38,991.00\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003E8,933.68\u003C/td\u003E\u003Ctd\u003E47,924.68\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003ERounding\u003C/td\u003E\u003Ctd\u003E0.32\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003EInvoice Total (in figures): INR 47,925.00\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003C/tr\u003E\u003C/table\u003E",
+        "image": null
+      },
+      {
+        "label": "table",
+        "reading_order": 259,
+        "block_order": null,
+        "group_id": 5,
+        "title_level": null,
+        "score": 0.9277962,
+        "bbox": [
+          235,
+          2978,
+          3216,
+          3677
+        ],
+        "block_polygon_points": [
+          235,
+          2978,
+          3216,
+          2978,
+          3216,
+          3677,
+          235,
+          3677
+        ],
+        "content": "\u003Ctable\u003E\u003Ctr\u003E\u003Ctd colspan=\u00222\u0022\u003EYou have not specified any notes that should appear in the Invoice. Please customize this information in the following page https://my.gstzen.in/~demo/a/gstins/1/update/\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd rowspan=\u00222\u0022\u003Ewww.cloudzen.in\\nCIN: ABCD....\u003C/td\u003E\u003Ctd\u003EE\u0026amp;OE\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EAuthorized Signatory\\nCloudZen Software Labs Pvt. Ltd.\u003C/td\u003E\u003C/tr\u003E\u003C/table\u003E",
+        "image": null
+      }
+    ]
+  }
+]

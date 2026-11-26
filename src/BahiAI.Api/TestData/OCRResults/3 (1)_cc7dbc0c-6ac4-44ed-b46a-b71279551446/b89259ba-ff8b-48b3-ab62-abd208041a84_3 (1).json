@@ -1,0 +1,243 @@
+[
+  {
+    "page_index": 0,
+    "width": 1242,
+    "height": 1755,
+    "blocks": [
+      {
+        "label": "header",
+        "reading_order": 8,
+        "block_order": null,
+        "group_id": 0,
+        "title_level": null,
+        "score": 0.82827526,
+        "bbox": [
+          966,
+          73,
+          1203,
+          95
+        ],
+        "block_polygon_points": [
+          966,
+          73,
+          1203,
+          73,
+          1203,
+          95,
+          966,
+          95
+        ],
+        "content": "ORIGINAL FOR RECIPIENT",
+        "image": null
+      },
+      {
+        "label": "image",
+        "reading_order": 40,
+        "block_order": null,
+        "group_id": 1,
+        "title_level": null,
+        "score": 0.6063439,
+        "bbox": [
+          84,
+          102,
+          278,
+          184
+        ],
+        "block_polygon_points": [
+          84,
+          102,
+          278,
+          102,
+          278,
+          184,
+          84,
+          184
+        ],
+        "content": "",
+        "image": "img_in_image_box_84_102_278_184.jpg"
+      },
+      {
+        "label": "doc_title",
+        "reading_order": 55,
+        "block_order": 1,
+        "group_id": 2,
+        "title_level": null,
+        "score": 0.83318895,
+        "bbox": [
+          478,
+          127,
+          897,
+          168
+        ],
+        "block_polygon_points": [
+          478,
+          127,
+          897,
+          127,
+          897,
+          168,
+          478,
+          168
+        ],
+        "content": "Equitas Small Finance Bank",
+        "image": null
+      },
+      {
+        "label": "paragraph_title",
+        "reading_order": 67,
+        "block_order": 2,
+        "group_id": 3,
+        "title_level": null,
+        "score": 0.47823077,
+        "bbox": [
+          465,
+          196,
+          898,
+          271
+        ],
+        "block_polygon_points": [
+          465,
+          196,
+          898,
+          196,
+          898,
+          271,
+          465,
+          271
+        ],
+        "content": "ARASIKERE, D NO 32/2, 1ST MAIN ROAD LAGGERE\n583125\nKARNATAKA",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 83,
+        "block_order": 3,
+        "group_id": 4,
+        "title_level": null,
+        "score": 0.37656388,
+        "bbox": [
+          72,
+          302,
+          313,
+          326
+        ],
+        "block_polygon_points": [
+          72,
+          302,
+          313,
+          302,
+          313,
+          326,
+          72,
+          326
+        ],
+        "content": "GSTIN: 29AQAPG1260E1ZC",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 94,
+        "block_order": 4,
+        "group_id": 5,
+        "title_level": null,
+        "score": 0.42959195,
+        "bbox": [
+          72,
+          326,
+          264,
+          349
+        ],
+        "block_polygon_points": [
+          72,
+          326,
+          264,
+          326,
+          264,
+          349,
+          72,
+          349
+        ],
+        "content": "PANNO: AQAPG1260E",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 99,
+        "block_order": 5,
+        "group_id": 6,
+        "title_level": null,
+        "score": 0.36544022,
+        "bbox": [
+          72,
+          350,
+          355,
+          373
+        ],
+        "block_polygon_points": [
+          72,
+          350,
+          355,
+          350,
+          355,
+          373,
+          72,
+          373
+        ],
+        "content": "CINNO: L65110KA2016PLC142162",
+        "image": null
+      },
+      {
+        "label": "text",
+        "reading_order": 106,
+        "block_order": 6,
+        "group_id": 7,
+        "title_level": null,
+        "score": 0.3167593,
+        "bbox": [
+          926,
+          315,
+          1198,
+          362
+        ],
+        "block_polygon_points": [
+          926,
+          315,
+          1198,
+          315,
+          1198,
+          362,
+          926,
+          362
+        ],
+        "content": "Email: ARSIKERE@GMAIL.COM\nPhone: 8574596854",
+        "image": null
+      },
+      {
+        "label": "table",
+        "reading_order": 150,
+        "block_order": null,
+        "group_id": 8,
+        "title_level": null,
+        "score": 0.8619313,
+        "bbox": [
+          70,
+          383,
+          1216,
+          1313
+        ],
+        "block_polygon_points": [
+          70,
+          383,
+          1216,
+          383,
+          1216,
+          1313,
+          70,
+          1313
+        ],
+        "content": "\u003Ctable\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003ETAX INVOICE\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EDetails of Recipient\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EInvoice No : 2901052300000003\\nDate : 06-05-2023\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EName:\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EShet\\naggere\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EReverse Charge : N\\nState : 29 - KARNATAKA\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EAddress:\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EKARNATAKA\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003EBranch Code : 10523\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EState:\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003E29-KARNATAKA\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003EPOS:\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003E9876789654\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EPhone:\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EGSTIN:\u003C/td\u003E\u003Ctd colspan=\u00223\u0022\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003ESI No\u003C/td\u003E\u003Ctd\u003EGoods/Service Description\u003C/td\u003E\u003Ctd\u003EHSN/SAC\u003C/td\u003E\u003Ctd\u003EAccount No\u003C/td\u003E\u003Ctd\u003ECBS Unique/Transaction No\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003EAmount\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd\u003E1\u003C/td\u003E\u003Ctd\u003Egoodsgnew\u003C/td\u003E\u003Ctd\u003E32132\u003C/td\u003E\u003Ctd\u003E5601526589457\u003C/td\u003E\u003Ctd\u003EDivakar\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003E847.46\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003E\u003C/td\u003E\u003Ctd\u003ETotal (A)\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003E847.46\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003ENature of Tax\u003C/td\u003E\u003Ctd\u003ETaxable Value in Rs\u003C/td\u003E\u003Ctd\u003ERate of tax\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EAdd : CGST\u003C/td\u003E\u003Ctd\u003E847.46\u003C/td\u003E\u003Ctd\u003E9.00 %\u003C/td\u003E\u003Ctd\u003E76.27\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EAdd : SGST/UTGST\u003C/td\u003E\u003Ctd\u003E847.46\u003C/td\u003E\u003Ctd\u003E9.00 %\u003C/td\u003E\u003Ctd\u003E76.27\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EAdd : IGST\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003EAdd : CESS\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003Ctd\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003E\u003C/td\u003E\u003Ctd\u003ETotal Tax (B)\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003E152.54\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00224\u0022\u003ETotal Invoice Value\u003C/td\u003E\u003Ctd\u003ETotal (A\u002BB)\u003C/td\u003E\u003Ctd colspan=\u00222\u0022\u003E1000.00\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003EAmount In Words : One Thousand Rupees Only\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003EFor Equitas Small Finance Bank\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003EE\u0026amp;OE\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003EAuthorised Signatory\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003ERegister Office Address: PB NO 55,32, SANGANKALROAD, GANDHINAGAR,583103\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003ERegional Office Address : tested jhgijdgfb,\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd colspan=\u00227\u0022\u003EDISCLAIMER: \u201C I/We hereby declare that though our aggregate turnover in any preceding financial year from 2017-18 onwards is more than the aggregate turnover notified under sub-rule (4) of rule 48, we are not required to prepare an invoice in terms of the provisions of the said sub-rule\u201D\u003C/td\u003E\u003C/tr\u003E\u003C/table\u003E",
+        "image": null
+      }
+    ]
+  }
+]
